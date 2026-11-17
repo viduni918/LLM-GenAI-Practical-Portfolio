@@ -82,11 +82,7 @@ To build, train, evaluate and save a Transformer language model from scratch. A 
 | 10 | 1.727 | 1.694 |
 | 15 | 1.567 | 1.546 |
 
-![Training log](./screenshots/lab03-training-log.png)
 
-![Loss curve](./screenshots/lab03-loss-curve.png)
-
-*Figure 1: Training and validation loss across 15 epochs.*
 
 ### **Model Evaluation**
 | Metric | Value |
@@ -96,7 +92,6 @@ To build, train, evaluate and save a Transformer language model from scratch. A 
 | Validation perplexity | 4.83 |
 | Random-guess perplexity (vocabulary size) | 75 |
 
-![Evaluation](./screenshots/lab03-evaluation.png)
 
 ### **Generated Stories (temperature 0.8)**
 | Prompt | Generated text (shortened) |
@@ -112,7 +107,6 @@ To build, train, evaluate and save a Transformer language model from scratch. A 
 | 1.0 | *"Once upon a time, be the blots winked is shis was toocth com it was peck..."* |
 | 1.5 | *"Once upon a time! Lilk is, donju fixKd!" Batcione ast?"As, Grend. Maxted..."* |
 
-![Generated stories](./screenshots/lab03-generated-stories.png)
 
 ### **Experiment Results**
 | Experiment | Parameters | Epochs | Training time | Val. loss | Perplexity |
@@ -123,16 +117,7 @@ To build, train, evaluate and save a Transformer language model from scratch. A 
 | 2 layers, 4 heads | 80,715 | 10 | 73.5 s | 1.793 | 6.01 |
 | 2 layers, 2 heads, 25 epochs | 80,715 | 25 | 169.8 s | 1.472 | 4.36 |
 
-![Experiment comparison](./screenshots/lab03-experiments.png)
 
-*Figure 2: Validation loss for each experiment.*
-
-### **Saved Model and Chat Window**
-![Model saved and reloaded](./screenshots/lab03-save-reload.png)
-
-![Gradio chat window](./screenshots/lab03-gradio-chat.png)
-
-*Figure 3: Gradio chat window continuing a story opening.*
 
 ## **5. Observations**
 
