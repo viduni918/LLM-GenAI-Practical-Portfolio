@@ -1,7 +1,6 @@
 # **Lab 01 – Sentiment Analysis Using Traditional Machine Learning**
 
 ## **1. Laboratory Session**
-- **Module:** PUSL 3205 – Large Language Models and Generative AI
 - **Practical:** Sentiment Analysis Using Traditional Machine Learning
 
 ## **2. Objective**
