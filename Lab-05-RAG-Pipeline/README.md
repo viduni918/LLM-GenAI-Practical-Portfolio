@@ -5,7 +5,7 @@
 - **Embedding Model:** `qwen3-embedding:0.6b`.
 - **Tools:** LangChain, ChromaDB, Ollama and Streamlit
 
-### Screenshot Evidence
+#### Screenshot Evidence
 Screenshots and short explanations are provided in
 [the screenshot evidence document](lab5_screenshots_explanations.docx).
 
