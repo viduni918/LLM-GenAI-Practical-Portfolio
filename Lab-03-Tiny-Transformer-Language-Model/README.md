@@ -5,6 +5,10 @@
 - **Dataset:** [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) 
 - **Tools:** Python, PyTorch, Hugging Face Datasets, Pandas, Matplotlib, Gradio
 
+### Screenshot Evidence
+Screenshots and short explanations are provided in
+[the screenshot evidence document](lab5_screenshots_explanations.docx).
+
 ## **2. Objective**
 To **build, train, evaluate and save a character-level Transformer language model from scratch** on the TinyStories dataset, and to test how **layers, attention heads and training length** affect performance.
 
