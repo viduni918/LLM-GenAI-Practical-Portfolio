@@ -6,6 +6,10 @@
 - **Dataset:** **37** custom question–answer pairs about a fictional computer shop, **TechZone Computers**
 - **Tools:** PyTorch, Transformers, Datasets, PEFT, TRL, bitsandbytes, SacreBLEU
 
+### Screenshot Evidence
+Screenshots and short explanations are provided in
+[the screenshot evidence document](lab4_screenshots_explanations.docx).
+
 ## **2. Objective**
 To **fine-tune a small instruction-tuned LLM** on a custom dataset using **LoRA**, and to compare the **original** and **fine-tuned** models on questions **not seen during training**.
 
