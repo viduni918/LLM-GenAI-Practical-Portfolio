@@ -3,7 +3,11 @@
 ## **1. Laboratory Session**
 - **Language Model:** `llama3.2:3b` through Ollama.
 - **Embedding Model:** `qwen3-embedding:0.6b`.
-- **Tools:** LangChain, ChromaDB, Ollama and Streamlit 
+- **Tools:** LangChain, ChromaDB, Ollama and Streamlit
+
+### Screenshot Evidence
+Screenshots and short explanations are provided in
+[the screenshot evidence document](lab5_screenshots_explanations.docx).
 
 ## **2. Objective**
 To build a university question-answering assistant using **Retrieval-Augmented Generation (RAG)**, support **multiple PDF documents**, and display answers with **supporting document references**.
