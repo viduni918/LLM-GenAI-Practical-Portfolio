@@ -6,6 +6,10 @@
 - **Scope:** Parts **A–D** (calculator and multiple tools, memory, RAG agent, Google Calendar)
 - **Tools:** LangChain, LangChain-Ollama, ChromaDB, SQLite, PyAutoGUI, PyGetWindow, Google Calendar API
 
+### Screenshot Evidence
+Screenshots and short explanations are provided in
+[the screenshot evidence document](lab6_screenshots_explanations.docx).
+
 ## **2. Objective**
 To build a **local tool-using AI agent** that selects and runs tools, stores and retrieves memory using **SQLite**, retrieves university knowledge using **RAG**, and reads **Google Calendar** schedules.
 
