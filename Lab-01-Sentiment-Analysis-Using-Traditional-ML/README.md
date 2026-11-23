@@ -3,7 +3,7 @@
 ## **1. Laboratory Session**
 - **Practical:** Sentiment Analysis Using Traditional Machine Learning
 
-### Screenshot Evidence 
+#### Screenshot Evidence 
 Screenshots and short explanations are provided in
 [the screenshot evidence document](lab1_screenshots_explanations.docx).
 
