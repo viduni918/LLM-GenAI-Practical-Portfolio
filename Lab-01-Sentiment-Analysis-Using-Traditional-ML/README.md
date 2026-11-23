@@ -3,6 +3,10 @@
 ## **1. Laboratory Session**
 - **Practical:** Sentiment Analysis Using Traditional Machine Learning
 
+### Screenshot Evidence 
+Screenshots and short explanations are provided in
+[the screenshot evidence document](lab1_screenshots_explanations.docx).
+
 ## **2. Objective**
 To practice basic **Natural Language Processing (NLP)** techniques, including **text preprocessing**, **Bag of Words (BOW)** representation, and **sentiment classification** using traditional machine learning algorithms.
 
