@@ -2,65 +2,50 @@
 
 ## **1. Student Details**
 - **Name:** Y.G. Viduni Nethkni
-- **Student Number:** 10965284 ( NSBM ID-34723)
+- **Student Number:** 10965284 (NSBM ID: 34723)
 - **Module:** PUSL3205 – Large Language Models and Generative AI
-- **Assessment:** P1 – Practical Portfolio
-- **GitHub Repository:** https://github.com/viduni918/LLM-GenAI-Practical-Portfolio
+- **Assessment:** Practical Portfolio
+- **GitHub Repository:** [LLM-GenAI-Practical-Portfolio](https://github.com/viduni918/LLM-GenAI-Practical-Portfolio)
 
 ## **2. Portfolio Overview**
-This repository documents my **individual practical work** from the module laboratory sessions. Each lab folder has its own `README.md` with the **objective, implementation, results, observations and learning outcomes**. The evidence (screenshots, notebooks, code) is stored in the same folder.
+This repository documents my individual practical work from the module laboratory sessions, including my contribution to the group activity.
+
+Each lab folder contains a `README.md` describing the objective, implementation, results, observations and learning outcomes. Supporting notebooks, source code and screenshot documents are included where applicable.
 
 ## **3. Laboratory Summary**
 
 | **Lab** | **Topic** | **Main Tools** | **Folder** |
 |---|---|---|---|
-| 1 | Sentiment analysis using traditional machine learning | Pandas, NLTK, Scikit-learn, TF-IDF/BOW | `Lab-01-Machine-Learning/` |
-| 2 | Using LLMs for everyday student challenges (group activity) | LLM chat tools | `Lab-02-LLM-Everyday-Life/` |
-| 3 | Developing a tiny Transformer language model | PyTorch, TinyStories dataset | `Lab-03-Tiny-Transformer/` |
-| 4 | Fine-tuning an LLM using LoRA/QLoRA | Transformers, PEFT, TRL, Qwen2.5-0.5B-Instruct | `Lab-04-Fine-Tune/` |
-| 5 | Retrieval-Augmented Generation (RAG) pipeline | LangChain, ChromaDB, Ollama, Streamlit | `Lab-05-RAG-Pipeline/` |
-| 6 | Tool-using AI agents (Parts A–D) | LangChain, Ollama, SQLite, Google Calendar API | `Lab-05-AI-Agents/` |
-
-> **Note:** The AI agents lab folder is named `Lab-05-AI-Agents` to follow the structure suggested in the assessment brief. It documents **Lab Sheet 6**.
+| 1 | Sentiment analysis using traditional machine learning | Python, Pandas, Scikit-learn, Bag of Words, Logistic Regression, Linear SVM | `Lab-01-Sentiment-Analysis-Using-Traditional-ML/` |
+| 2 | Using LLMs for everyday student challenges (group activity) | LLM chat tools | `Lab-02-AI-in-Everyday-Challenges/` |
+| 3 | Developing a tiny Transformer language model | Python, PyTorch, Hugging Face Datasets, Gradio | `Lab-03-Tiny-Transformer-Language-Model/` |
+| 4 | Fine-tuning an LLM using LoRA | Transformers, PEFT, TRL, Qwen2.5-0.5B-Instruct, SacreBLEU | `Lab-04-Fine-Tuning/` |
+| 5 | Retrieval-Augmented Generation (RAG) pipeline | LangChain, ChromaDB, Ollama, Streamlit, PyMuPDF | `Lab-05-RAG-Pipeline/` |
+| 6 | Tool-using AI agents (Parts A–D) | LangChain, Ollama, SQLite, PyAutoGUI, PyGetWindow, Google Calendar API | `Lab-06-AI-Agents/` |
 
 ## **4. Key Results**
-- **Lab 1:** [Best model and accuracy/F1 score]
-- **Lab 2:** [Product concept developed by your group]
-- **Lab 3:** [Final loss/perplexity and a short note on generated text]
-- **Lab 4:** Trained **0.88%** of the parameters with LoRA. Training loss fell from **0.789 to 0.088**. The fine-tuned model learned the **shop's answer style** but **not the correct facts**.
-- **Lab 5:** Indexed multiple lecture PDFs and answered questions with **document names and page numbers** through a Streamlit interface.
-- **Lab 6:** Built local agents that **select tools**, store memory in **SQLite**, search the **university knowledge base**, and read **Google Calendar** events.
+- **Lab 1:** Used 3,000 labelled reviews with an 80/20 train–test split. Logistic Regression achieved 82.8% test accuracy using Bag of Words, while Linear SVM achieved similar performance (about 82–83%). The model correctly classified 6 of 7 new sentences but misclassified a sarcastic example, highlighting limitations in capturing context.
+- **Lab 2:** [Replace with your group's product name, its purpose and your contribution.]
+- **Lab 3:** Built a tiny Transformer with 80,715 parameters and trained it on TinyStories for 15 epochs. The final validation loss was 1.5744 and perplexity was 4.83, compared with a uniform random-guess baseline of 75. The generated text showed story-like structures but contained misspelled words.
+- **Lab 4:** Trained approximately 0.88% of the parameters with LoRA. Training loss fell from 0.789 to 0.088. The fine-tuned model adopted the shop-assistant answer style but answered none of the six reworded factual test questions correctly.
+- **Lab 5:** Indexed multiple lecture PDFs and answered questions with document names and page numbers through a Streamlit interface.
+- **Lab 6:** Built local agents that select tools, store and retrieve information using SQLite, search the university knowledge base and read Google Calendar events.
 
-## **5. Repository Structure**
+## **5. How to Use This Repository**
+1. Open the `README.md` inside each lab folder for the objective, implementation, results and observations.
+2. Open the `lab*_screenshots_explanations.docx` files, where provided, for screenshot evidence and short explanations. See the Lab 2 folder for group-activity documentation.
+3. Open `lab1_notebook.ipynb`, `lab3_notebook.ipynb` and `lab4_notebook.ipynb` in their respective lab folders for the Jupyter notebook implementations.
+4. Labs 5 and 6 contain Python source files in `rag_src/` and `agent_src/`. These applications use Ollama with `llama3.2:3b` and `qwen3-embedding:0.6b`.
+5. Refer to each lab's setup instructions. Lab 5 dependencies are recorded in `Lab-05-RAG-Pipeline/requirements.txt`.
+6. The Lab 6 RAG agent uses the knowledge base built in Lab 5, so set up the Lab 5 knowledge base first.
+7. Read `Final-Reflection.md` for a summary of the practical knowledge, skills and lessons gained throughout the module.
 
-```text
-LLM-Practical-Portfolio/
-│
-├── README.md
-├── Lab-01-Machine-Learning/
-├── Lab-02-LLM-Everyday-Life/
-├── Lab-03-Tiny-Transformer/
-├── Lab-04-Fine-Tune/
-├── Lab-05-RAG-Pipeline/
-├── Lab-05-AI-Agents/
-└── Final-Reflection.md
-```
+## **6. Security Note**
+Authentication files such as `credentials.json`, `client_secret*.json` and `token.json` should not be uploaded to this repository. Local memory data such as `agent_memory.db` should also remain private.
 
-## **6. How to Use This Repository**
-1. Open the `README.md` inside each lab folder.
-2. Check the `screenshots/` or `results/` folder for evidence.
-3. Open the `notebook/` or `notebooks/` folder for Jupyter notebooks (Labs 1, 3, 4).
-4. Labs 5 and 6 contain Python source files and need **Ollama** with `llama3.2:3b` and `qwen3-embedding:0.6b`.
-5. Lab 6 (RAG agent) uses the knowledge base built in **Lab 5**, so set up Lab 5 first.
+These files should be excluded using `.gitignore`. Users running the calendar integration must configure their own Google OAuth credentials.
 
-## **7. Security Note**
-Credential files are **not uploaded** to this repository, including `credentials.json`, `client_secret*.json` and `token.json`. Local memory data such as `agent_memory.db` is also excluded. They are listed in `.gitignore`.
+## **7. Overall Summary**
+This portfolio brings together my practical learning in traditional NLP, Transformer language models, fine-tuning, RAG and AI agents. It shows my progress from sentiment classification to building applications that answer questions from documents, retrieve stored information and use external tools.
 
-## **8. Generative AI Declaration**
-Generative AI was used in an **assistive role**, as allowed for this assessment:
-- **A2 – Planning and structuring** the documentation.
-- **A4 – Research assistance.**
-- **A5 – Language refinement** of the documentation.
-- **A8 – Technical guidance and debugging support.**
-
-I reviewed the outputs and checked that the documentation matches my own implementation and results. The signed Generative AI Declaration form is submitted with this portfolio.
+The notebooks, source code, screenshot documents and observations record both the working results and the limitations encountered during implementation. Overall, these activities strengthened my understanding of how to build, test and critically evaluate LLM-based applications.
