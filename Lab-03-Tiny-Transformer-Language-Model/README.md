@@ -5,7 +5,7 @@
 - **Dataset:** [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) 
 - **Tools:** Python, PyTorch, Hugging Face Datasets, Pandas, Matplotlib, Gradio
 
-### Screenshot Evidence
+#### Screenshot Evidence
 Screenshots and short explanations are provided in
 [the screenshot evidence document](lab3_screenshots_explanations.docx).
 
