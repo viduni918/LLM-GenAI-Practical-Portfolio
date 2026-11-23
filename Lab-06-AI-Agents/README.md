@@ -6,7 +6,7 @@
 - **Scope:** Parts **A–D** (calculator and multiple tools, memory, RAG agent, Google Calendar)
 - **Tools:** LangChain, LangChain-Ollama, ChromaDB, SQLite, PyAutoGUI, PyGetWindow, Google Calendar API
 
-### Screenshot Evidence
+#### Screenshot Evidence
 Screenshots and short explanations are provided in
 [the screenshot evidence document](lab6_screenshots_explanations.docx).
 
