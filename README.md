@@ -27,11 +27,11 @@ Click a folder name to open it.
 
 ## **4. Key Results**
 - **Lab 1:** Used 3,000 labelled reviews with an 80/20 train–test split. Logistic Regression achieved 82.8% test accuracy using Bag of Words, while Linear SVM achieved similar performance (about 82–83%). The model correctly classified 6 of 7 new sentences but misclassified a sarcastic example, highlighting limitations in capturing context.
-- **Lab 2:** For the "Forgetful Student" challenge, our group designed PackWise, an app that builds a daily packing checklist from the student's timetable and habits and reminds them about missing items when they leave home. I contributed to the analysis, solution ideas, flow diagram and presentation.
+- **Lab 2:** Our group designed PackWise, an app that creates a daily packing list and reminds students of missing items when they leave home. I contributed to the analysis, flow diagram and presentation.
 - **Lab 3:** Built a tiny Transformer with 80,715 parameters and trained it on TinyStories for 15 epochs. The final validation loss was 1.5744 and perplexity was 4.83, compared with a uniform random-guess baseline of 75. The generated text showed story-like structures but contained misspelled words.
 - **Lab 4:** Trained approximately 0.88% of the parameters with LoRA. Training loss fell from 0.789 to 0.088. The fine-tuned model adopted the shop-assistant answer style but answered none of the six reworded factual test questions correctly.
-- **Lab 5:** Indexed multiple lecture PDFs and answered questions with document names and page numbers through a Streamlit interface.
-- **Lab 6:** Built local agents that select tools, store and retrieve information using SQLite, search the university knowledge base and read Google Calendar events.
+- **Lab 5:** Built a RAG chatbot that answers questions using ChromaDB, a cross-encoder reranker and `llama3.2:3b`.
+- **Lab 6:** Built AI agents that choose the right tool for calculations, SQLite memory, course questions and Google Calendar. The agent picked the correct tool each time.
 
 ## **5. How to Use This Repository**
 1. Open the `README.md` inside each lab folder for the objective, implementation, results and observations.
