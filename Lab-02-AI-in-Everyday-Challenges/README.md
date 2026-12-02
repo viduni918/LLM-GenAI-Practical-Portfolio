@@ -36,7 +36,7 @@ Click a file name to open it.
 | File | Description |
 | --- | --- |
 | [packwise_app_flow.png](group-activity/packwise_app_flow.png) | Flow diagram of the PackWise solution (team work) |
-| [PackWise App.html](group-activity/PackWise%20App.html) | AI-assisted clickable HTML mockup of the user interface (too large to preview on GitHub: use **Download raw file** and open it in a browser) |
+| [PackWise App.html](group-activity/PackWise%20App.html) | AI-assisted clickable HTML mockup of the user interface ( **Download raw file** and open it in a browser) |
 | [Packwise.pptx](group-activity/Packwise.pptx) | Team presentation slides |
 
 ## What I learned
