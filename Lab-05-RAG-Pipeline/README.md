@@ -70,9 +70,8 @@ These examples demonstrate question answering, but are **not a formal accuracy e
 - Recognised the need to evaluate **answer reliability**, rather than assuming that a displayed source guarantees correctness.
 
 ## **Files**
-- **`rag_src/app.py`** – Streamlit application.
-- **`rag_src/ingest.py`** – PDF-ingestion script.
-- **`rag_src/rag_pipeline.py`** – RAG pipeline and terminal question answering.
-- **`requirements.txt`** – Python dependencies.
-- **`README.md`** – Lab documentation.
-- **`screenshots/`** – Practical evidence screenshots.
+- **[rag_src/app.py](rag_src/app.py)** – Streamlit application.
+- **[rag_src/ingest.py](rag_src/ingest.py)** – PDF ingestion script.
+- **[rag_src/rag_pipeline.py](rag_src/rag_pipeline.py)** – RAG pipeline and terminal question answering.
+- **[requirements.txt](requirements.txt)** – Python dependencies.
+- **[lab5_screenshots_explanations.docx](lab5_screenshots_explanations.docx)** – Practical evidence screenshots with explanations.
