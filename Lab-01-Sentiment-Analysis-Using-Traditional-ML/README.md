@@ -85,6 +85,4 @@ Through this practical, I gained hands-on experience in:
 - Evaluating models using **classification metrics**.
 - Understanding the **limitations** of traditional sentiment analysis techniques.
 
-## **9. Files**
-- **`notebook/sentiment_analysis.ipynb`** – Complete Python implementation and results.
-- **`screenshots/`** – Supporting screenshots of the practical activities and outputs.
+ 
