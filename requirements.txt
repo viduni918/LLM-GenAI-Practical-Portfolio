@@ -1,0 +1,48 @@
+# LLM Practical Portfolio 
+
+# Common (all labs) 
+numpy
+pandas
+matplotlib
+jupyter
+
+# Lab 1: Sentiment analysis with traditional ML
+scikit-learn
+seaborn
+
+# Lab 3: Tiny Transformer language model
+torch
+datasets
+gradio
+
+# Lab 4: Fine-tuning with LoRA 
+transformers
+peft
+trl
+accelerate
+sacrebleu
+# bitsandbytes   # only needed for QLoRA on a CUDA GPU (this lab used LoRA, so it is optional)
+
+# Lab 5: RAG pipeline 
+langchain-core
+langchain-community
+langchain-ollama
+langchain-chroma
+langchain-text-splitters
+chromadb
+pymupdf
+sentence-transformers
+streamlit
+
+# Lab 6: AI agents 
+pyautogui
+pygetwindow
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+
+# ---------- Not installed with pip ----------
+# Labs 5 and 6 need Ollama (https://ollama.com) with these models:
+#   ollama pull llama3.2:3b
+#   ollama pull qwen3-embedding:0.6b
+# Lab 6 Google Calendar: create your own OAuth credentials.json (never commit it).
