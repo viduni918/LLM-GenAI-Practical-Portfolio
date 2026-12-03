@@ -92,7 +92,12 @@ To build a **local tool-using AI agent** that selects and runs tools, stores and
 - Configured **Google OAuth** and used the **Google Calendar API**.
 - Recognised the **security, reliability, and privacy** issues in agents that access local files and personal accounts.
 
-
-
+## **Files**
+- **[agent_src/calculator_agent.py](agent_src/calculator_agent.py)** – Agent that performs calculations using Windows Calculator.
+- **[agent_src/memory_rag_agent.py](agent_src/memory_rag_agent.py)** – Agent that stores and recalls information in SQLite and answers course questions.
+- **[agent_src/multiple_tools_agent.py](agent_src/multiple_tools_agent.py)** – Agent that chooses between several tools for each request.
+- **[agent_src/calendar_agent.py](agent_src/calendar_agent.py)** – Agent that reads upcoming events from Google Calendar.
+- **[agent_src/requirements.txt](agent_src/requirements.txt)** – Python dependencies.
+- **[lab6_screenshots_explanations.docx](lab6_screenshots_explanations.docx)** – Practical evidence screenshots with explanations.
 
 
