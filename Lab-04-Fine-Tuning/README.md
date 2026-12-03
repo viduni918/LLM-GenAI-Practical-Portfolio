@@ -75,7 +75,4 @@ To **fine-tune a small instruction-tuned LLM** on a custom dataset using **LoRA*
 - Compared models fairly using **unseen questions, BLEU and a key-fact check**.
 - Learned that small-scale fine-tuning changes **style** more easily than it teaches **facts**, and can increase **hallucination**.
 
-## **Files**
-- **`notebook/lab4_notebook.ipynb`** – Implementation and outputs.
-- **`techzone_lora/final_adapter/`** – Saved LoRA adapter.
-- **`screenshots/`** – Evidence screenshots.
+ 
