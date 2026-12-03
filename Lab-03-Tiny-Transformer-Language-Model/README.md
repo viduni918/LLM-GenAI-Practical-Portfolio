@@ -84,7 +84,4 @@ To **build, train, evaluate and save a character-level Transformer language mode
 - **Saving and reloading** a model and building a **Gradio** interface.
 - Why real LLMs need **more data, more parameters, subword tokenizers and instruction fine-tuning**.
 
-## **Files**
-- **`notebook/lab3_notebook.ipynb`** – Implementation and outputs.
-- **`model/tiny_transformer.pt`** – Saved model.
-- **`screenshots/`** – Evidence screenshots.
+ 
