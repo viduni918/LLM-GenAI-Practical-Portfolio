@@ -42,4 +42,4 @@
 - **Agents:** Handle time zones correctly, keep memory after restarts and confirm important actions
 
 ## **4. Overall Reflection**
-This module changed how I see AI. I started by asking whether a model *works*, and finished by asking whether its answers are *correct, grounded and safe*. I can now build complete LLM applications, from training and fine-tuning to retrieval and tool use, and I have the critical mindset to test them properly. This gives me a strong foundation for developing reliable and responsible AI systems.
+This module changed how I see AI. I started by asking whether a model works, and finished by asking whether its answers are correct, grounded and safe. I can now build complete LLM applications, from training and fine-tuning to retrieval and tool use, and I have the critical mindset to test them properly. This gives me a strong foundation for developing reliable and responsible AI systems.
