@@ -1,6 +1,7 @@
 # **Final Reflection – Large Language Models and Generative AI**
 
-**Name:** Y.G. Viduni Nethkini  **Student Number:** 10965284 (NSBM ID: 34723)  
+**Name:** Y.G. Viduni Nethkini  **Student Number:** 10965284 (NSBM ID: 34723)
+
 
 ## **1. Practical Knowledge and Skills Gained**
 
